@@ -17,14 +17,15 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap">
-<a class="brand" href="/"><picture><source media="(max-width:520px)" srcset="/img/logo-short.svg" width="3307" height="955"><img src="/img/logo-horizontal.svg" alt="Cloudi Software home" width="7167" height="955"></picture></a>
-<nav aria-label="Main"><a href="/#products">Products</a><a class="opt" href="/#tools">Tools</a><a class="opt" href="/#about">About</a><a href="/support.html">Support</a></nav>
+<a class="brand" href="/"><picture><source media="(max-width:700px)" srcset="/img/logo-short.svg" width="3307" height="955"><img src="/img/logo-horizontal.svg" alt="Cloudi Software home" width="7167" height="955"></picture></a>
+<nav aria-label="Main"><a href="/#products">Products</a><a class="opt" href="/#tools">Tools</a><a class="opt" href="/#about">About</a><a href="/support.html" aria-current="page">Support</a></nav>
 </div></header>
+<script>(()=>{const n=document.querySelector(".nav"),f=()=>n.classList.toggle("stuck",scrollY>8);f();addEventListener("scroll",f,{passive:true})})()</script>
 <main id="main">
 <div class="wrap"><div class="doc">
 <h1>Support</h1>
