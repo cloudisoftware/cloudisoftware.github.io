@@ -12,8 +12,9 @@ p{margin:0;text-wrap:pretty}
 
 .nav{position:sticky;top:0;z-index:5;background:rgb(247 250 253/.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:66px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;font:700 19px var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand svg{width:34px;height:auto}
+.brand{flex:none}
+.brand img{height:27px;width:auto}
+.flogo{height:62px;width:auto;margin-bottom:16px}
 .nav nav{display:flex;gap:4px}
 .nav nav a{color:var(--soft);text-decoration:none;font-size:15px;font-weight:500;padding:9px 13px;border-radius:99px}
 .nav nav a:hover{color:var(--ink);background:var(--sky)}
@@ -70,7 +71,7 @@ section.plain{padding:clamp(56px,8vw,100px) 0 0}
 .about p{margin-top:16px;color:#35496a}
 dl{margin:0}dt{font-weight:600}dd{margin:2px 0 18px;color:#35496a}
 footer{margin-top:72px;border-top:1px solid var(--line);padding:30px 0 44px;color:var(--soft);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+footer .wrap{display:flex;align-items:flex-end;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
 footer a{color:var(--soft);margin-left:20px}footer a:first-child{margin-left:0}
 
 .doc{max-width:760px;padding:clamp(48px,7vw,84px) 0 0}
@@ -91,6 +92,6 @@ footer a{color:var(--soft);margin-left:20px}footer a:first-child{margin-left:0}
 }
 @media(max-width:520px){
  .nav nav a{padding:9px 8px;font-size:14px}.nav nav a.opt{display:none}
- .brand{font-size:17px}.tool{padding:20px}
+ .tool{padding:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
